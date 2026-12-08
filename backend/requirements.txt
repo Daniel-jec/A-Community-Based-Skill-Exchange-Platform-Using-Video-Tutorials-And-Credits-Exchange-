@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+firebase-admin
+torch
+torchvision
+transformers
+av
+numpy
+soundfile

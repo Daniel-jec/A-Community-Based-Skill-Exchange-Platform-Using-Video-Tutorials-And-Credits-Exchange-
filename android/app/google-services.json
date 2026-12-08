@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "985204227375",
+    "project_id": "skill-exchange-platform-18566",
+    "storage_bucket": "skill-exchange-platform-18566.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985204227375:android:92fe28e0bfc469eee335da",
+        "android_client_info": {
+          "package_name": "com.example.frontend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBSrIxxGwcOU766JLPWXeUCpIkz_kpftg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985204227375:android:9937d99161ef5b77e335da",
+        "android_client_info": {
+          "package_name": "com.example.frontend2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBSrIxxGwcOU766JLPWXeUCpIkz_kpftg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985204227375:android:cd4d26db1c7e5590e335da",
+        "android_client_info": {
+          "package_name": "com.example.skill_exchange_platform"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBSrIxxGwcOU766JLPWXeUCpIkz_kpftg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
